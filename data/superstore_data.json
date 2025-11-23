@@ -1,0 +1,220 @@
+{
+  "users" : [ {
+    "roleType" : "SUPER_USER",
+    "userId" : "USR-1099F3AB",
+    "name" : "Super Admin",
+    "password" : "admin123",
+    "role" : "SUPER_USER"
+  }, {
+    "roleType" : "WAREHOUSE_ADMIN",
+    "userId" : "USR-308BCA02",
+    "name" : "WH Admin 1",
+    "password" : "pass",
+    "role" : "WAREHOUSE_ADMIN"
+  }, {
+    "roleType" : "STORE_ADMIN",
+    "userId" : "USR-05B662C4",
+    "name" : "Store Admin 1",
+    "password" : "pass",
+    "role" : "STORE_ADMIN"
+  }, {
+    "roleType" : "WAREHOUSE_KEEPER",
+    "userId" : "USR-0D331B46",
+    "name" : "WH Keeper 1",
+    "password" : "pass",
+    "role" : "WAREHOUSE_KEEPER"
+  }, {
+    "roleType" : "STORE_KEEPER",
+    "userId" : "USR-11D55E6F",
+    "name" : "Store Keeper 1",
+    "password" : "pass",
+    "role" : "STORE_KEEPER"
+  }, {
+    "roleType" : "END_USER",
+    "userId" : "USR-A3AF2348",
+    "name" : "Customer 1",
+    "password" : "pass",
+    "role" : "END_USER"
+  } ],
+  "warehouses" : [ {
+    "warehouseId" : "WH-7A52CFF4",
+    "name" : "Central Warehouse",
+    "location" : "New York",
+    "storeIds" : [ "STR-43702F1E" ],
+    "categories" : [ {
+      "categoryId" : "CAT-73012C06",
+      "name" : "Electronics",
+      "subcategories" : [ {
+        "subcategoryId" : "SUBCAT-88EA72D5",
+        "name" : "Laptops",
+        "items" : [ {
+          "itemCode" : "ITEM-001",
+          "name" : "Laptop Pro",
+          "description" : "Sample item: Laptop Pro",
+          "costPerUnit" : 1200.0,
+          "inventoryQuantity" : 10,
+          "maxDailyUsage" : 10,
+          "maxLeadTime" : 5,
+          "avgDailyUsage" : 6.0,
+          "avgLeadTime" : 3.0,
+          "eoq" : 316.22776601683796,
+          "safetyStock" : 32.0,
+          "reorderPoint" : 50.0,
+          "d" : 100.0,
+          "k" : 1000.0,
+          "h" : 2.0
+        } ]
+      }, {
+        "subcategoryId" : "SUBCAT-F155CAE6",
+        "name" : "Peripherals",
+        "items" : [ {
+          "itemCode" : "ITEM-002",
+          "name" : "Mouse Wireless",
+          "description" : "Sample item: Mouse Wireless",
+          "costPerUnit" : 25.0,
+          "inventoryQuantity" : 50,
+          "maxDailyUsage" : 5,
+          "maxLeadTime" : 3,
+          "avgDailyUsage" : 2.0,
+          "avgLeadTime" : 2.0,
+          "eoq" : 707.1067811865476,
+          "safetyStock" : 11.0,
+          "reorderPoint" : 15.0,
+          "d" : 500.0,
+          "k" : 500.0,
+          "h" : 1.0
+        }, {
+          "itemCode" : "ITEM-003",
+          "name" : "Keyboard Mech",
+          "description" : "Sample item: Keyboard Mech",
+          "costPerUnit" : 75.0,
+          "inventoryQuantity" : 5,
+          "maxDailyUsage" : 15,
+          "maxLeadTime" : 7,
+          "avgDailyUsage" : 8.0,
+          "avgLeadTime" : 4.0,
+          "eoq" : 282.842712474619,
+          "safetyStock" : 73.0,
+          "reorderPoint" : 105.0,
+          "d" : 200.0,
+          "k" : 1000.0,
+          "h" : 5.0
+        } ]
+      }, {
+        "subcategoryId" : "SUBCAT-1F20A856",
+        "name" : "Displays",
+        "items" : [ {
+          "itemCode" : "ITEM-004",
+          "name" : "Monitor 27in",
+          "description" : "Sample item: Monitor 27in",
+          "costPerUnit" : 300.0,
+          "inventoryQuantity" : 2,
+          "maxDailyUsage" : 8,
+          "maxLeadTime" : 4,
+          "avgDailyUsage" : 4.0,
+          "avgLeadTime" : 2.0,
+          "eoq" : 129.09944487358058,
+          "safetyStock" : 24.0,
+          "reorderPoint" : 32.0,
+          "d" : 50.0,
+          "k" : 500.0,
+          "h" : 3.0
+        } ]
+      } ]
+    }, {
+      "categoryId" : "CAT-2AC0BBA0",
+      "name" : "Office Supplies",
+      "subcategories" : [ ]
+    } ]
+  } ],
+  "stores" : [ {
+    "storeId" : "STR-43702F1E",
+    "name" : "Downtown Store",
+    "location" : "New York",
+    "warehouseId" : "WH-7A52CFF4",
+    "categories" : [ {
+      "categoryId" : "CAT-73012C06",
+      "name" : "Electronics",
+      "subcategories" : [ {
+        "subcategoryId" : "SUBCAT-88EA72D5",
+        "name" : "Laptops",
+        "items" : [ {
+          "itemCode" : "ITEM-001",
+          "name" : "Laptop Pro",
+          "description" : "Sample item: Laptop Pro",
+          "costPerUnit" : 1200.0,
+          "inventoryQuantity" : 10,
+          "maxDailyUsage" : 10,
+          "maxLeadTime" : 5,
+          "avgDailyUsage" : 6.0,
+          "avgLeadTime" : 3.0,
+          "eoq" : 316.22776601683796,
+          "safetyStock" : 32.0,
+          "reorderPoint" : 50.0,
+          "d" : 100.0,
+          "k" : 1000.0,
+          "h" : 2.0
+        } ]
+      }, {
+        "subcategoryId" : "SUBCAT-F155CAE6",
+        "name" : "Peripherals",
+        "items" : [ {
+          "itemCode" : "ITEM-002",
+          "name" : "Mouse Wireless",
+          "description" : "Sample item: Mouse Wireless",
+          "costPerUnit" : 25.0,
+          "inventoryQuantity" : 50,
+          "maxDailyUsage" : 5,
+          "maxLeadTime" : 3,
+          "avgDailyUsage" : 2.0,
+          "avgLeadTime" : 2.0,
+          "eoq" : 707.1067811865476,
+          "safetyStock" : 11.0,
+          "reorderPoint" : 15.0,
+          "d" : 500.0,
+          "k" : 500.0,
+          "h" : 1.0
+        }, {
+          "itemCode" : "ITEM-003",
+          "name" : "Keyboard Mech",
+          "description" : "Sample item: Keyboard Mech",
+          "costPerUnit" : 75.0,
+          "inventoryQuantity" : 5,
+          "maxDailyUsage" : 15,
+          "maxLeadTime" : 7,
+          "avgDailyUsage" : 8.0,
+          "avgLeadTime" : 4.0,
+          "eoq" : 282.842712474619,
+          "safetyStock" : 73.0,
+          "reorderPoint" : 105.0,
+          "d" : 200.0,
+          "k" : 1000.0,
+          "h" : 5.0
+        } ]
+      }, {
+        "subcategoryId" : "SUBCAT-1F20A856",
+        "name" : "Displays",
+        "items" : [ {
+          "itemCode" : "ITEM-004",
+          "name" : "Monitor 27in",
+          "description" : "Sample item: Monitor 27in",
+          "costPerUnit" : 300.0,
+          "inventoryQuantity" : 2,
+          "maxDailyUsage" : 8,
+          "maxLeadTime" : 4,
+          "avgDailyUsage" : 4.0,
+          "avgLeadTime" : 2.0,
+          "eoq" : 129.09944487358058,
+          "safetyStock" : 24.0,
+          "reorderPoint" : 32.0,
+          "d" : 50.0,
+          "k" : 500.0,
+          "h" : 3.0
+        } ]
+      } ]
+    } ]
+  } ],
+  "orders" : [ ],
+  "messages" : [ ],
+  "alerts" : [ ]
+}
